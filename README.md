@@ -44,6 +44,13 @@ const rizky = {
 <!-- ===== EXPERIENCE ===== -->
 ## 💼 Experience
 
+**KARM** — *Founder & CEO*
+`karm.web.id · Sekarang`
+
+- Membangun dan mengelola KARM, kumpulan alat gratis berbasis browser: teks, kalkulator, konversi satuan dan mata uang, gambar, QR code, tool developer, sampai penyusun paper IEEE.
+- Semua alat berjalan di browser tanpa akun, jadi fokusnya sederhana: cepat, privat, dan tidak perlu install.
+- Bertanggung jawab atas arah produk, pengembangan, dan operasional.
+
 **PT Rucika** — *IT Business Analyst & System Analyst (Magang)*
 `Cibitung, Jawa Barat · 2026 — Sekarang`
 
