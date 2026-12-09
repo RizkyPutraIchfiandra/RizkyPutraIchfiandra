@@ -72,12 +72,12 @@ const rizky = {
 
 <div align="center">
 
-| 🚀 Project | 🔗 Repo |
-| :--- | :--- |
-| **Spam Email Detector** — Machine learning classifier for spam emails | [MachineLearning-SpamEmailDetector](https://github.com/RizkyPutraIchfiandra/MachineLearning-SpamEmailDetector) |
-| **Moodreader** — Emotion & mood analysis from text | [Moodreader](https://github.com/RizkyPutraIchfiandra/Moodreader) |
-| **BiWeather** — AI-based front-end weather application | [Front-End-Project-AI-BiWeather](https://github.com/RizkyPutraIchfiandra/Front-End-Project-AI-BiWeather) |
-| **Needleman-Wunsch** — Global sequence alignment implementation | [Needleman-Wunsch-Algorithm](https://github.com/RizkyPutraIchfiandra/Needleman-Wunsch-Algorithm) |
+| 🚀 Project | 📝 Description | 🔗 Link |
+| :--- | :--- | :--- |
+| **OSIRIS** | Open Source Intelligence & Reconnaissance Integrated System | [Repo](https://github.com/RizkyPutraIchfiandra/OSIRIS) · [Live](https://osirisai.live) |
+| **SiPresMa UCN** | Sistem presensi mahasiswa berbasis pengenalan wajah | [Repo](https://github.com/RizkyPutraIchfiandra/SiPresMa-UCN) · [Live](https://sipresma-ucn.vercel.app/) |
+| **AkuMalazzz** | Portfolio gamer & streamer dengan stats YouTube/TikTok realtime | [Repo](https://github.com/RizkyPutraIchfiandra/AkuMalazzz) · [Live](https://aku-malazzz.vercel.app/) |
+| **Finku** | Aplikasi pencatat pengeluaran harian, lengkap dengan build Android | [Repo](https://github.com/RizkyPutraIchfiandra/Finku-MoneyTracker) · [APK](https://github.com/RizkyPutraIchfiandra/finku/releases/latest/download/finku-1.0.0.apk) |
 
 </div>
 
