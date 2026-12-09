@@ -58,11 +58,7 @@ const rizky = {
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=RizkyPutraIchfiandra&theme=tokyonight&hide_border=true" alt="streak" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/58A6FF/RizkyPutraIchfiandra" alt="contribution chart" />
+  <a href="https://github.com/RizkyPutraIchfiandra?tab=overview">Lihat graph kontribusi resmi GitHub (selalu terbaru)</a>
 </div>
 
 <br/>
