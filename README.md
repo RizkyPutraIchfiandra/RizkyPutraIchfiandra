@@ -52,16 +52,16 @@ const rizky = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RizkyPutraIchfiandra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=RizkyPutraIchfiandra&theme=tokyonight&hide_border=true" alt="streak" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RizkyPutraIchfiandra&theme=tokyonight" alt="stats" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RizkyPutraIchfiandra&theme=tokyonight" alt="top languages" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RizkyPutraIchfiandra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <img src="https://streak-stats.demolab.com?user=RizkyPutraIchfiandra&theme=tokyonight&hide_border=true" alt="streak" />
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RizkyPutraIchfiandra&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img width="100%" src="https://ghchart.rshah.org/58A6FF/RizkyPutraIchfiandra" alt="contribution chart" />
 </div>
 
 <br/>
@@ -70,21 +70,14 @@ const rizky = {
 ## 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/RizkyPutraIchfiandra/MachineLearning-SpamEmailDetector">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RizkyPutraIchfiandra&repo=MachineLearning-SpamEmailDetector&theme=tokyonight&hide_border=true" alt="Spam Email Detector" />
-  </a>
-  <a href="https://github.com/RizkyPutraIchfiandra/Moodreader">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RizkyPutraIchfiandra&repo=Moodreader&theme=tokyonight&hide_border=true" alt="Moodreader" />
-  </a>
-</div>
 
-<div align="center">
-  <a href="https://github.com/RizkyPutraIchfiandra/Front-End-Project-AI-BiWeather">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RizkyPutraIchfiandra&repo=Front-End-Project-AI-BiWeather&theme=tokyonight&hide_border=true" alt="BiWeather" />
-  </a>
-  <a href="https://github.com/RizkyPutraIchfiandra/Needleman-Wunsch-Algorithm">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RizkyPutraIchfiandra&repo=Needleman-Wunsch-Algorithm&theme=tokyonight&hide_border=true" alt="Needleman-Wunsch" />
-  </a>
+| 🚀 Project | 🔗 Repo |
+| :--- | :--- |
+| **Spam Email Detector** — Machine learning classifier for spam emails | [MachineLearning-SpamEmailDetector](https://github.com/RizkyPutraIchfiandra/MachineLearning-SpamEmailDetector) |
+| **Moodreader** — Emotion & mood analysis from text | [Moodreader](https://github.com/RizkyPutraIchfiandra/Moodreader) |
+| **BiWeather** — AI-based front-end weather application | [Front-End-Project-AI-BiWeather](https://github.com/RizkyPutraIchfiandra/Front-End-Project-AI-BiWeather) |
+| **Needleman-Wunsch** — Global sequence alignment implementation | [Needleman-Wunsch-Algorithm](https://github.com/RizkyPutraIchfiandra/Needleman-Wunsch-Algorithm) |
+
 </div>
 
 <br/>
