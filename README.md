@@ -12,7 +12,8 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=RizkyPutraIchfiandra&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
   <a href="https://github.com/RizkyPutraIchfiandra?tab=followers"><img src="https://img.shields.io/github/followers/RizkyPutraIchfiandra?label=Followers&style=flat&color=0e75b6" alt="followers" /></a>
-  <a href="https://rizky-putra-ichfiandra.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-000?style=flat&logo=vercel&logoColor=white" alt="portfolio" /></a>
+  <a href="https://ichfiandra.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ichfiandra.vercel.app-000?style=flat&logo=vercel&logoColor=white" alt="portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ichfiandra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin" /></a>
   <a href="mailto:putrarizky0206@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="email" /></a>
 </div>
 
