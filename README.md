@@ -41,6 +41,24 @@ const rizky = {
 
 <br/>
 
+<!-- ===== HIGHLIGHTS & ACHIEVEMENTS ===== -->
+## Highlights & Achievements
+
+<div align="center">
+  <a href="https://karm.web.id"><img src="https://img.shields.io/badge/Founder_%26_CEO-KARM-FFD700?style=for-the-badge&labelColor=1f2937" alt="Founder & CEO KARM" /></a>
+  <a href="https://www.linkedin.com/in/ichfiandra/"><img src="https://img.shields.io/badge/IT_Business_Analyst-PT_Rucika-0e75b6?style=for-the-badge&labelColor=1f2937" alt="IT Business Analyst PT Rucika" /></a>
+  <a href="https://binus.ac.id"><img src="https://img.shields.io/badge/BINUS_University-Computer_Science-3b82f6?style=for-the-badge&labelColor=1f2937" alt="BINUS University" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/RizkyPutraIchfiandra?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/RizkyPutraIchfiandra&query=$.public_repos&label=Public%20Repos&style=for-the-badge&labelColor=1f2937&color=181717&logo=github&logoColor=white" alt="public repos" /></a>
+  <a href="https://github.com/RizkyPutraIchfiandra?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/RizkyPutraIchfiandra&query=$.followers&label=Followers&style=for-the-badge&labelColor=1f2937&color=0e75b6&logo=github&logoColor=white" alt="followers" /></a>
+  <a href="https://github.com/RizkyPutraIchfiandra/OSIRIS"><img src="https://img.shields.io/badge/Built-OSIRIS-8b5cf6?style=for-the-badge&labelColor=1f2937" alt="OSIRIS" /></a>
+  <a href="https://github.com/RizkyPutraIchfiandra/WaspadaLink"><img src="https://img.shields.io/badge/Built-WaspadaLink-10b981?style=for-the-badge&labelColor=1f2937" alt="WaspadaLink" /></a>
+</div>
+
+<br/>
+
 <!-- ===== EXPERIENCE ===== -->
 ## 💼 Experience
 
